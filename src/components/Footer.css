@@ -1,0 +1,50 @@
+.footer {
+  background: linear-gradient(135deg, #b7bcf2, #e0f7fa); /* fond dégradé léger */
+  color: var(--text-color);
+  text-align: center;
+  padding: 25px 20px;
+  margin-top: auto;
+  border-top: 2px solid rgba(0,0,0,0.1);
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -6px 18px rgba(0,0,0,0.08); /* ombre subtile améliorée */
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.app.dark .footer {
+  background: linear-gradient(135deg, #1b1b1b, #2c2c2c);
+  box-shadow: 0 -6px 18px rgba(0,0,0,0.4);
+}
+
+/* Social links */
+.socials {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.socials a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: color 0.3s ease, background 0.3s ease, transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.socials a:hover {
+  color: #fff;
+  background-color: var(--accent); /* hover coloré et visible */
+  transform: scale(1.15); /* effet zoom plus dynamique */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsive petit écran */
+@media (max-width: 500px) {
+  .socials {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

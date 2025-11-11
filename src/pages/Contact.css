@@ -1,0 +1,99 @@
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #a3ebf4, #ffffff);
+  transition: background 0.4s ease, color 0.4s ease;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.app.dark .contact {
+  background: linear-gradient(135deg, #1a1a1a, #333333);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  margin: 0 auto;
+  gap: 18px;
+  padding: 25px;
+  background-color: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.app.dark .contact-form {
+  background-color: rgba(40,40,40,0.95);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: var(--card-bg, #fff);
+  color: var(--text-color);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 8px rgba(0,123,255,0.4);
+  outline: none;
+}
+
+.contact-form button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-form button:hover {
+  background: #005fa3;
+  transform: scale(1.06);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.sent-confirm {
+  margin-top: 12px;
+  color: #28a745;
+  font-weight: 600;
+  font-size: 1rem;
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+
+/* Animation fadeIn pour confirmation */
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Responsive petits écrans */
+@media (max-width: 480px) {
+  .contact {
+    padding: 40px 10px;
+  }
+  .contact-form {
+    width: 90%;
+    padding: 20px;
+  }
+}

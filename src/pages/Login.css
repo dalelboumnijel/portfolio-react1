@@ -1,0 +1,158 @@
+/* Container principal centré */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #a3ebf4, #f0f9ff); /* fond clair */
+  transition: background 0.5s ease;
+}
+
+.app.dark .login-container {
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* fond sombre */
+}
+
+/* Carte du formulaire avec gradient léger */
+.login-card {
+  background: linear-gradient(145deg, #ffffff, #e0f2fe);
+  padding: 40px 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  width: 360px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.5s ease;
+}
+
+.app.dark .login-card {
+  background: linear-gradient(145deg, #1e293b, #111827);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.08);
+}
+
+.login-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Header avec logo */
+.login-header {
+  margin-bottom: 25px;
+}
+
+.login-logo {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  border: 2px solid #3b82f6;
+}
+
+.login-header h2 {
+  font-size: 1.9rem;
+  color: #1e3a8a;
+  margin-bottom: 5px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.app.dark .login-header h2 {
+  color: #93c5fd;
+  background: linear-gradient(90deg, #60a5fa, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.login-header p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.app.dark .login-header p {
+  color: #cbd5e1;
+}
+
+/* Formulaire avec input colorés */
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease, background 0.3s, color 0.3s;
+  background-color: #fff;
+  color: #222;
+}
+
+.app.dark .login-form input {
+  background-color: #1e293b;
+  color: #eee;
+  border: 1px solid #555;
+}
+
+.login-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.4);
+  transform: scale(1.02);
+}
+
+/* Bouton de connexion avec gradient */
+.btn-login {
+  width: 100%;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.btn-login:hover {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Message d'erreur */
+.error-message {
+  color: #ef4444;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* Liens sous le formulaire */
+.login-links {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.link-button:hover {
+  color: #1d4ed8;
+}
+
+/* Responsive pour petits écrans */
+@media (max-width: 400px) {
+  .login-card {
+    width: 90%;
+    padding: 30px;
+  }
+}
